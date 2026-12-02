@@ -1,49 +1,8 @@
 {
-  "youtube": [
-    {
-      "source": "youtube",
-      "channel": "Asianometry (Jon Y)",
-      "handle": "@asianometry",
-      "tag": "产业研究",
-      "title": "Hollow Core: Breakthrough Optical Fiber",
-      "videoId": "g6mOO3D9Mkc",
-      "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
-      "publishedAt": "2026-11-29T23:00:24+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "美投讲美股",
-      "handle": "@MeiTouJun",
-      "tag": "中文压缩",
-      "title": "最担心的来了！AI泡沫破裂？美股还有救吗？",
-      "videoId": "v_2Q_rdJPf0",
-      "url": "https://www.youtube.com/watch?v=v_2Q_rdJPf0",
-      "publishedAt": "2026-11-22T13:00:00+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Crypto Could Become the World's Largest Capital Market",
-      "videoId": "tqAowc9zj40",
-      "url": "https://www.youtube.com/watch?v=tqAowc9zj40",
-      "publishedAt": "2026-11-29T20:30:01+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Solana’s President on the Next Era of Crypto | with Lily Liu at Breakpoint 2026 in London",
-      "videoId": "JZbuLchDbbw",
-      "url": "https://www.youtube.com/watch?v=JZbuLchDbbw",
-      "publishedAt": "2026-11-21T16:01:51+00:00"
-    }
-  ],
+  "youtube": [],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 0
   },
-  "generatedAt": "2026-11-30T17:51:41.168Z",
+  "generatedAt": "2026-12-02T00:45:03.076Z",
   "lookbackHours": 336
 }
