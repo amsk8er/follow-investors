@@ -1,20 +1,8 @@
 {
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Invest Like the Best",
-      "host": "Patrick O'Shaughnessy",
-      "tag": "认知框架",
-      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
-      "guid": "41d5cf3e-eed5-11f1-987a-0b9344915f4e",
-      "url": "https://colossus.com/episode/built-to-keep-changing/",
-      "publishedAt": "Thu, 03 Dec 2026 13:00:00 -0000",
-      "description": "My guest today is Michael Dell, the founder and CEO of Dell. Few people have successfully navigated as many technology cycles as Michael. His first product was an upgrade kit for IBM computers, which he built in his dorm room, and today Dell is a major force behind the AI buildout and a key partner to SpaceX. Dell is also turning that technology on itself. Michael warned his team that a faster, cheaper competitor was coming, so they set out to become that company first. They're reimagining every"
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 1
+    "podcastEpisodes": 0
   },
-  "generatedAt": "2026-12-04T06:36:07.314Z",
+  "generatedAt": "2026-12-05T14:55:54.272Z",
   "lookbackHours": 336
 }

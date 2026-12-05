@@ -2,48 +2,38 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Asianometry (Jon Y)",
-      "handle": "@asianometry",
-      "tag": "产业研究",
-      "title": "Austria Revolutionized Steelmaking with Pure Oxygen",
-      "videoId": "6TW3BTOsS3U",
-      "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
-      "publishedAt": "2026-12-03T23:00:31+00:00"
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Why Candy Digital Is Betting on Solana | The CEO Tad Smith at Breakpoint 2026 in London",
+      "videoId": "Oj-xzkZTXJc",
+      "url": "https://www.youtube.com/watch?v=Oj-xzkZTXJc",
+      "publishedAt": "2026-12-05T14:00:36+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "NEAR’s Illia Polosukhin: AI Will Need Blockchain at Breakpoint 2026 in London",
-      "videoId": "U1umooJM0rc",
-      "url": "https://www.youtube.com/watch?v=U1umooJM0rc",
-      "publishedAt": "2026-12-03T13:00:20+00:00"
+      "title": "Why Solana Is The Most Undervalued Asset Right Now",
+      "videoId": "GTmH2yYPGYY",
+      "url": "https://www.youtube.com/watch?v=GTmH2yYPGYY",
+      "publishedAt": "2026-12-04T22:00:15+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Is the Fed Losing Control of Its Messaging?",
-      "videoId": "Dhc2crxSucE",
-      "url": "https://www.youtube.com/watch?v=Dhc2crxSucE",
-      "publishedAt": "2026-12-03T12:45:07+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Bitcoin Has Fallen 8 Weeks Straight - What's Next? Trading the Market w/ Kris Bullock &amp; Bijan Maleki",
-      "videoId": "TOYlOgQBKfM",
-      "url": "https://www.youtube.com/watch?v=TOYlOgQBKfM",
-      "publishedAt": "2026-11-26T07:04:35+00:00"
+      "title": "🔴 Drinks with the Danes LIVE with Andreas Steno &amp; Mikkel Rosenvold",
+      "videoId": "tI3rtr2JSfY",
+      "url": "https://www.youtube.com/watch?v=tI3rtr2JSfY",
+      "publishedAt": "2026-12-01T09:01:59+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 3
   },
-  "generatedAt": "2026-12-04T06:36:07.314Z",
+  "generatedAt": "2026-12-05T14:55:54.272Z",
   "lookbackHours": 336
 }
