@@ -2,38 +2,48 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Why Candy Digital Is Betting on Solana | The CEO Tad Smith at Breakpoint 2026 in London",
-      "videoId": "Oj-xzkZTXJc",
-      "url": "https://www.youtube.com/watch?v=Oj-xzkZTXJc",
-      "publishedAt": "2026-12-05T14:00:36+00:00"
+      "channel": "美投讲美股",
+      "handle": "@MeiTouJun",
+      "tag": "中文压缩",
+      "title": "5笔交易，看懂巴菲特的一生！",
+      "videoId": "ikI8Yx7BYj0",
+      "url": "https://www.youtube.com/watch?v=ikI8Yx7BYj0",
+      "publishedAt": "2026-12-06T05:19:19+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Why Solana Is The Most Undervalued Asset Right Now",
-      "videoId": "GTmH2yYPGYY",
-      "url": "https://www.youtube.com/watch?v=GTmH2yYPGYY",
-      "publishedAt": "2026-12-04T22:00:15+00:00"
+      "title": "When Will the Macro Setup Turn Bullish? with Andreas Steno &amp; Mikkel Rosenvold | Macro Mondays",
+      "videoId": "JLqXdi3yxxA",
+      "url": "https://www.youtube.com/watch?v=JLqXdi3yxxA",
+      "publishedAt": "2026-11-30T15:43:05+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "🔴 Drinks with the Danes LIVE with Andreas Steno &amp; Mikkel Rosenvold",
-      "videoId": "tI3rtr2JSfY",
-      "url": "https://www.youtube.com/watch?v=tI3rtr2JSfY",
-      "publishedAt": "2026-12-01T09:01:59+00:00"
+      "title": "Baillie Gifford: Tokenization Is the Future of Finance | Kathrin Hamilton Breakpoint 2026 in London",
+      "videoId": "fELJMouAz18",
+      "url": "https://www.youtube.com/watch?v=fELJMouAz18",
+      "publishedAt": "2026-11-28T14:00:14+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "AI Agents Are About to Change Crypto Security | Ledger's Ian Rogers at Breakpoint 2026 in London",
+      "videoId": "eS5TB2gRsR8",
+      "url": "https://www.youtube.com/watch?v=eS5TB2gRsR8",
+      "publishedAt": "2026-11-26T13:00:23+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 3
+    "youtubeVideos": 4
   },
-  "generatedAt": "2026-12-05T14:55:54.272Z",
+  "generatedAt": "2026-12-06T14:54:48.360Z",
   "lookbackHours": 336
 }
