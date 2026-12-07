@@ -2,48 +2,58 @@
   "youtube": [
     {
       "source": "youtube",
+      "channel": "Asianometry (Jon Y)",
+      "handle": "@asianometry",
+      "tag": "产业研究",
+      "title": "Sodium Ion Batteries are Here. Now What?",
+      "videoId": "fqZ9olqIEwM",
+      "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
+      "publishedAt": "2026-12-06T23:00:08+00:00"
+    },
+    {
+      "source": "youtube",
       "channel": "美投讲美股",
       "handle": "@MeiTouJun",
       "tag": "中文压缩",
-      "title": "5笔交易，看懂巴菲特的一生！",
-      "videoId": "ikI8Yx7BYj0",
-      "url": "https://www.youtube.com/watch?v=ikI8Yx7BYj0",
-      "publishedAt": "2026-12-06T05:19:19+00:00"
+      "title": "现在美股表现竟和18年一模一样？当年美股一路跌到平安夜！最糟的还没来？",
+      "videoId": "tGHBqLDUxYU",
+      "url": "https://www.youtube.com/watch?v=tGHBqLDUxYU",
+      "publishedAt": "2026-11-29T03:34:18+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "When Will the Macro Setup Turn Bullish? with Andreas Steno &amp; Mikkel Rosenvold | Macro Mondays",
-      "videoId": "JLqXdi3yxxA",
-      "url": "https://www.youtube.com/watch?v=JLqXdi3yxxA",
-      "publishedAt": "2026-11-30T15:43:05+00:00"
+      "title": "The Biggest Macro Week of the Year? with Andreas Steno &amp; Mikkel Rosenvold | Macro Mondays",
+      "videoId": "pwXN_3eSX40",
+      "url": "https://www.youtube.com/watch?v=pwXN_3eSX40",
+      "publishedAt": "2026-12-07T13:41:26+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Baillie Gifford: Tokenization Is the Future of Finance | Kathrin Hamilton Breakpoint 2026 in London",
-      "videoId": "fELJMouAz18",
-      "url": "https://www.youtube.com/watch?v=fELJMouAz18",
-      "publishedAt": "2026-11-28T14:00:14+00:00"
+      "title": "Trading the Market LIVE @ 1pm ET w/ Kris Bullock and Bijan Maleki",
+      "videoId": "kFgdNZg0hSA",
+      "url": "https://www.youtube.com/watch?v=kFgdNZg0hSA",
+      "publishedAt": "2026-12-07T13:37:20+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "AI Agents Are About to Change Crypto Security | Ledger's Ian Rogers at Breakpoint 2026 in London",
-      "videoId": "eS5TB2gRsR8",
-      "url": "https://www.youtube.com/watch?v=eS5TB2gRsR8",
-      "publishedAt": "2026-11-26T13:00:23+00:00"
+      "title": "Bitwise CIO Says Solana Could Be Worth $300 Billion",
+      "videoId": "LLuhxZR7R5o",
+      "url": "https://www.youtube.com/watch?v=LLuhxZR7R5o",
+      "publishedAt": "2026-12-06T20:30:13+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 5
   },
-  "generatedAt": "2026-12-06T14:54:48.360Z",
+  "generatedAt": "2026-12-07T17:56:19.370Z",
   "lookbackHours": 336
 }
