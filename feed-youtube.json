@@ -5,15 +5,25 @@
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "What Bitcoin’s Previous Cycles Tell Us",
-      "videoId": "ki6EHSWaU0A",
-      "url": "https://www.youtube.com/watch?v=ki6EHSWaU0A",
-      "publishedAt": "2026-12-09T00:30:02+00:00"
+      "title": "The Future of Money Transfer Is Onchain | Western Union's Malcolm Clarke @ Breakpoint 2026 in London",
+      "videoId": "mcmlWIo2zTo",
+      "url": "https://www.youtube.com/watch?v=mcmlWIo2zTo",
+      "publishedAt": "2026-12-10T13:00:12+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Bitcoin Isn't Broken! Why the Crypto Panic Is Overblown",
+      "videoId": "-JPnoYPVHyw",
+      "url": "https://www.youtube.com/watch?v=-JPnoYPVHyw",
+      "publishedAt": "2026-12-09T21:00:06+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 1
+    "youtubeVideos": 2
   },
-  "generatedAt": "2026-12-09T19:43:53.946Z",
+  "generatedAt": "2026-12-10T21:39:31.531Z",
   "lookbackHours": 336
 }

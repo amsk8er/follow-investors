@@ -1,8 +1,20 @@
 {
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Invest Like the Best",
+      "host": "Patrick O'Shaughnessy",
+      "tag": "认知框架",
+      "title": "Ben &amp; Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+      "guid": "e01de2ae-f45b-11f1-9cb4-ebfea97a7852",
+      "url": "https://colossus.com/episode/the-efficiency-frontier/",
+      "publishedAt": "Thu, 10 Dec 2026 13:00:00 -0000",
+      "description": "My guests today are Ben and Asher Spector, the brothers behind Flapping Airplanes. Back at MIT, Ben co-founded a student accelerator called Prod and bought his classmates dinner to talk them into starting companies. One of those was Cursor, and watching it grow into a generational company gave them both the confidence to take a big swing of their own. Now they run a 23-person lab betting against what they call the end of history, the idea that AI has become just a race for compute. We get into w"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 1
   },
-  "generatedAt": "2026-12-09T19:43:53.946Z",
+  "generatedAt": "2026-12-10T21:39:31.531Z",
   "lookbackHours": 336
 }
