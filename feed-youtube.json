@@ -2,28 +2,48 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "The Future of Money Transfer Is Onchain | Western Union's Malcolm Clarke @ Breakpoint 2026 in London",
-      "videoId": "mcmlWIo2zTo",
-      "url": "https://www.youtube.com/watch?v=mcmlWIo2zTo",
-      "publishedAt": "2026-12-10T13:00:12+00:00"
+      "channel": "Asianometry (Jon Y)",
+      "handle": "@asianometry",
+      "tag": "产业研究",
+      "title": "The Soviet UNIX Connected a Dying Country",
+      "videoId": "82bDdAJ_UnI",
+      "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
+      "publishedAt": "2026-12-10T23:00:06+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Bitcoin Isn't Broken! Why the Crypto Panic Is Overblown",
-      "videoId": "-JPnoYPVHyw",
-      "url": "https://www.youtube.com/watch?v=-JPnoYPVHyw",
-      "publishedAt": "2026-12-09T21:00:06+00:00"
+      "title": "Why the AI Boom Could Force the Fed to Print Money",
+      "videoId": "gSf3OUTR088",
+      "url": "https://www.youtube.com/watch?v=gSf3OUTR088",
+      "publishedAt": "2026-12-11T22:00:08+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Kristin Smith: Crypto Can’t Go Back to the Old Days| President, Solana Policy Institute @ Breakpoint",
+      "videoId": "26mmtJ9cLdc",
+      "url": "https://www.youtube.com/watch?v=26mmtJ9cLdc",
+      "publishedAt": "2026-12-10T15:23:35+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Bitcoin Is Coiling — Which Way Does It Break? | Trading the Market LIVE",
+      "videoId": "S9n7XhfmfWM",
+      "url": "https://www.youtube.com/watch?v=S9n7XhfmfWM",
+      "publishedAt": "2026-12-03T07:07:42+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 2
+    "youtubeVideos": 4
   },
-  "generatedAt": "2026-12-10T21:39:31.531Z",
+  "generatedAt": "2026-12-11T22:40:51.019Z",
   "lookbackHours": 336
 }
