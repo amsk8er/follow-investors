@@ -2,48 +2,38 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Asianometry (Jon Y)",
-      "handle": "@asianometry",
-      "tag": "产业研究",
-      "title": "Austria Revolutionized Steelmaking with Pure Oxygen",
-      "videoId": "6TW3BTOsS3U",
-      "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
-      "publishedAt": "2026-12-03T23:00:31+00:00"
+      "channel": "美投讲美股",
+      "handle": "@MeiTouJun",
+      "tag": "中文压缩",
+      "title": "美联储在憋什么大招？美股迎来关键转折！你该如何应对？",
+      "videoId": "TUlOR1KxQ-k",
+      "url": "https://www.youtube.com/watch?v=TUlOR1KxQ-k",
+      "publishedAt": "2026-12-13T03:21:19+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "The Future Is AI on the Front End, Blockchain on the Back End | NEAR’s Illia Polosukhin @ Breakpoint",
-      "videoId": "U1umooJM0rc",
-      "url": "https://www.youtube.com/watch?v=U1umooJM0rc",
-      "publishedAt": "2026-12-03T13:00:20+00:00"
+      "title": "Why Candy Digital Is Betting on Solana | The CEO Tad Smith at Breakpoint 2026 in London",
+      "videoId": "Oj-xzkZTXJc",
+      "url": "https://www.youtube.com/watch?v=Oj-xzkZTXJc",
+      "publishedAt": "2026-12-05T14:00:36+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Is the Fed Losing Control of Its Messaging?",
-      "videoId": "Dhc2crxSucE",
-      "url": "https://www.youtube.com/watch?v=Dhc2crxSucE",
-      "publishedAt": "2026-12-03T12:45:07+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Jupiter Wants to Become the Google of Assets | Kash Dhanda at Breakpoint 2026 in London",
-      "videoId": "qPPyTR5aBYk",
-      "url": "https://www.youtube.com/watch?v=qPPyTR5aBYk",
-      "publishedAt": "2026-12-01T13:00:29+00:00"
+      "title": "Why Solana Is The Most Undervalued Asset Right Now",
+      "videoId": "GTmH2yYPGYY",
+      "url": "https://www.youtube.com/watch?v=GTmH2yYPGYY",
+      "publishedAt": "2026-12-04T22:00:15+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 3
   },
-  "generatedAt": "2026-12-12T21:18:41.929Z",
+  "generatedAt": "2026-12-13T20:38:36.426Z",
   "lookbackHours": 336
 }
