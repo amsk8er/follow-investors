@@ -2,38 +2,38 @@
   "youtube": [
     {
       "source": "youtube",
+      "channel": "Asianometry (Jon Y)",
+      "handle": "@asianometry",
+      "tag": "产业研究",
+      "title": "Why Airlines Don’t Make Airplanes",
+      "videoId": "s74HmD5gonE",
+      "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
+      "publishedAt": "2026-12-13T23:00:10+00:00"
+    },
+    {
+      "source": "youtube",
       "channel": "美投讲美股",
       "handle": "@MeiTouJun",
       "tag": "中文压缩",
-      "title": "美联储在憋什么大招？美股迎来关键转折！你该如何应对？",
-      "videoId": "TUlOR1KxQ-k",
-      "url": "https://www.youtube.com/watch?v=TUlOR1KxQ-k",
-      "publishedAt": "2026-12-13T03:21:19+00:00"
+      "title": "5笔投资，看懂巴菲特的一生！",
+      "videoId": "ikI8Yx7BYj0",
+      "url": "https://www.youtube.com/watch?v=ikI8Yx7BYj0",
+      "publishedAt": "2026-12-06T05:19:19+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Why Candy Digital Is Betting on Solana | The CEO Tad Smith at Breakpoint 2026 in London",
-      "videoId": "Oj-xzkZTXJc",
-      "url": "https://www.youtube.com/watch?v=Oj-xzkZTXJc",
-      "publishedAt": "2026-12-05T14:00:36+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Why Solana Is The Most Undervalued Asset Right Now",
-      "videoId": "GTmH2yYPGYY",
-      "url": "https://www.youtube.com/watch?v=GTmH2yYPGYY",
-      "publishedAt": "2026-12-04T22:00:15+00:00"
+      "title": "What’s next for the Dollar? With Andreas Steno | Macro Mondays",
+      "videoId": "p1fFXlVzXOs",
+      "url": "https://www.youtube.com/watch?v=p1fFXlVzXOs",
+      "publishedAt": "2026-12-14T15:39:52+00:00"
     }
   ],
   "stats": {
     "youtubeVideos": 3
   },
-  "generatedAt": "2026-12-13T20:38:36.426Z",
+  "generatedAt": "2026-12-14T23:57:27.089Z",
   "lookbackHours": 336
 }
