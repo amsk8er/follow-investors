@@ -5,35 +5,45 @@
       "channel": "Asianometry (Jon Y)",
       "handle": "@asianometry",
       "tag": "产业研究",
-      "title": "Why Airlines Don’t Make Airplanes",
-      "videoId": "s74HmD5gonE",
-      "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
-      "publishedAt": "2026-12-13T23:00:10+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "美投讲美股",
-      "handle": "@MeiTouJun",
-      "tag": "中文压缩",
-      "title": "5笔投资，看懂巴菲特的一生！",
-      "videoId": "ikI8Yx7BYj0",
-      "url": "https://www.youtube.com/watch?v=ikI8Yx7BYj0",
-      "publishedAt": "2026-12-06T05:19:19+00:00"
+      "title": "Sodium Ion Batteries are Here. Now What?",
+      "videoId": "fqZ9olqIEwM",
+      "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
+      "publishedAt": "2026-12-06T23:00:08+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "What’s next for the Dollar? With Andreas Steno | Macro Mondays",
-      "videoId": "p1fFXlVzXOs",
-      "url": "https://www.youtube.com/watch?v=p1fFXlVzXOs",
-      "publishedAt": "2026-12-14T15:39:52+00:00"
+      "title": "Inflation, Fed Cuts, Recession: What’s Mispriced? w/ Andreas Steno and Mikkel Rosenvold",
+      "videoId": "OiVe5FP-4VU",
+      "url": "https://www.youtube.com/watch?v=OiVe5FP-4VU",
+      "publishedAt": "2026-12-15T21:30:35+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "The Fed Turns Hawkish. Markets Aren’t Buying It!",
+      "videoId": "KLKqIwPnaB0",
+      "url": "https://www.youtube.com/watch?v=KLKqIwPnaB0",
+      "publishedAt": "2026-12-15T19:00:35+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Why Bitcoin Could Collapse Within 10 Years with Justin Bons at Breakpoint 2026 in London",
+      "videoId": "UQVvJEavfKs",
+      "url": "https://www.youtube.com/watch?v=UQVvJEavfKs",
+      "publishedAt": "2026-12-15T12:30:20+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 3
+    "youtubeVideos": 4
   },
-  "generatedAt": "2026-12-14T23:57:27.089Z",
+  "generatedAt": "2026-12-16T01:45:19.739Z",
   "lookbackHours": 336
 }
