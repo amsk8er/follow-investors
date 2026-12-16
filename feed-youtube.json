@@ -2,48 +2,38 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Asianometry (Jon Y)",
-      "handle": "@asianometry",
-      "tag": "产业研究",
-      "title": "Sodium Ion Batteries are Here. Now What?",
-      "videoId": "fqZ9olqIEwM",
-      "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
-      "publishedAt": "2026-12-06T23:00:08+00:00"
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Will the Fed Cut in December? | Macro Mondays: November 24, 2025",
+      "videoId": "f_EKxI9QdIw",
+      "url": "https://www.youtube.com/watch?v=f_EKxI9QdIw",
+      "publishedAt": "2026-12-16T14:29:26+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Inflation, Fed Cuts, Recession: What’s Mispriced? w/ Andreas Steno and Mikkel Rosenvold",
-      "videoId": "OiVe5FP-4VU",
-      "url": "https://www.youtube.com/watch?v=OiVe5FP-4VU",
-      "publishedAt": "2026-12-15T21:30:35+00:00"
+      "title": "Macro Mondays LIVE @10am ET with Andreas Steno &amp; Mikkel Rosenvold",
+      "videoId": "6NO32C9-D9o",
+      "url": "https://www.youtube.com/watch?v=6NO32C9-D9o",
+      "publishedAt": "2026-12-16T14:28:34+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "The Fed Turns Hawkish. Markets Aren’t Buying It!",
-      "videoId": "KLKqIwPnaB0",
-      "url": "https://www.youtube.com/watch?v=KLKqIwPnaB0",
-      "publishedAt": "2026-12-15T19:00:35+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Why Bitcoin Could Collapse Within 10 Years with Justin Bons at Breakpoint 2026 in London",
-      "videoId": "UQVvJEavfKs",
-      "url": "https://www.youtube.com/watch?v=UQVvJEavfKs",
-      "publishedAt": "2026-12-15T12:30:20+00:00"
+      "title": "Trading The Markets LIVE @ 1pm ET w/ Kris Bullock and Bijan Maleki",
+      "videoId": "DekYzRoXn1I",
+      "url": "https://www.youtube.com/watch?v=DekYzRoXn1I",
+      "publishedAt": "2026-12-16T14:27:06+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 3
   },
-  "generatedAt": "2026-12-16T01:45:19.739Z",
+  "generatedAt": "2026-12-16T16:29:51.570Z",
   "lookbackHours": 336
 }
