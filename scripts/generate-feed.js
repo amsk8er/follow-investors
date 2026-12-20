@@ -59,11 +59,61 @@ function saveState(state) {
   writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));
 }
 
-// --- X / Twitter via TwitterAPI.io ---
+// --- Public X timelines ---
+// Opt in with a separate server-side SORSA_API_KEY. One metered page per account.
+async function fetchSorsaTimeline(handle, key) {
+  const res = await fetchWithTimeout('https://api.sorsa.io/v3/user-tweets', {
+    method: 'POST',
+    headers: { ApiKey: key, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ username: handle.replace(/^@/, ''), type: 'posts', with_replies: false }),
+    redirect: 'error',
+  });
+  if (!res.ok) throw new Error(`Sorsa HTTP ${res.status}`);
+  const data = await res.json();
+  if (!Array.isArray(data?.tweets)) throw new Error('Invalid Sorsa timeline');
+
+  // Reuse the author on the timeline instead of requesting the profile separately.
+  const posts = data.tweets.filter(t => t && !t.is_reply && !t.retweeted_status && !t.full_text?.startsWith("RT @"));
+  const user = posts.find(t => t.user?.description)?.user || {};
+  const seen = new Set();
+  const rawTweets = [];
+  for (const post of posts) {
+    const id = String(post.id || '');
+    if (!/^\d+$/.test(id) || seen.has(id)) continue;
+    seen.add(id);
+    rawTweets.push({
+      id, text: post.full_text || '', createdAt: post.created_at,
+      likeCount: post.likes_count, retweetCount: post.retweet_count, replyCount: post.reply_count,
+    });
+  }
+  return { user, rawTweets };
+}
+
+async function fetchLegacyTimeline(handle, apiKey) {
+  // TwitterAPI.io free-tier QPS: 1 req per 5s. Throttle before every fetch.
+  await sleep(5500);
+  const profileRes = await fetchWithTimeout(
+    `https://api.twitterapi.io/twitter/user/info?userName=${handle}`,
+    { headers: { 'X-API-Key': apiKey } }
+  );
+  const profileData = await profileRes.json();
+  const user = profileData.data || {};
+
+  await sleep(5500);
+  const tweetsRes = await fetchWithTimeout(
+    `https://api.twitterapi.io/twitter/user/last_tweets?userName=${handle}`,
+    { headers: { 'X-API-Key': apiKey } }
+  );
+  const tweetsData = await tweetsRes.json();
+  const rawTweets = tweetsData.data?.tweets || [];
+  return { user, rawTweets };
+}
+
 async function fetchTweets(sources, state) {
+  const sorsaKey = process.env.SORSA_API_KEY?.trim();
   const apiKey = process.env.TWITTERAPI_IO_KEY;
-  if (!apiKey) {
-    console.warn('[X] TWITTERAPI_IO_KEY not set, skipping tweets');
+  if (!sorsaKey && !apiKey) {
+    console.warn('[X] Set SORSA_API_KEY or TWITTERAPI_IO_KEY to include tweets');
     return { x: [], stats: { xAccounts: 0, totalTweets: 0 } };
   }
 
@@ -72,22 +122,9 @@ async function fetchTweets(sources, state) {
 
   for (const account of sources.x) {
     try {
-      // TwitterAPI.io free-tier QPS: 1 req per 5s. Throttle before every fetch.
-      await sleep(5500);
-      const profileRes = await fetchWithTimeout(
-        `https://api.twitterapi.io/twitter/user/info?userName=${account.handle}`,
-        { headers: { 'X-API-Key': apiKey } }
-      );
-      const profileData = await profileRes.json();
-      const user = profileData.data || {};
-
-      await sleep(5500);
-      const tweetsRes = await fetchWithTimeout(
-        `https://api.twitterapi.io/twitter/user/last_tweets?userName=${account.handle}`,
-        { headers: { 'X-API-Key': apiKey } }
-      );
-      const tweetsData = await tweetsRes.json();
-      const rawTweets = tweetsData.data?.tweets || [];
+      const { user, rawTweets } = sorsaKey
+        ? await fetchSorsaTimeline(account.handle, sorsaKey)
+        : await fetchLegacyTimeline(account.handle, apiKey);
 
       const tweets = rawTweets
         .filter(t => {
