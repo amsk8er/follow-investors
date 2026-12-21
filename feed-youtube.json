@@ -5,45 +5,35 @@
       "channel": "Asianometry (Jon Y)",
       "handle": "@asianometry",
       "tag": "产业研究",
-      "title": "The Soviet UNIX Connected a Dying Country",
-      "videoId": "82bDdAJ_UnI",
-      "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
-      "publishedAt": "2026-12-10T23:00:06+00:00"
+      "title": "Onsens versus Geothermal Energy in Japan",
+      "videoId": "DOG2lmRNMdA",
+      "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
+      "publishedAt": "2026-12-20T23:00:39+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "美投讲美股",
+      "handle": "@MeiTouJun",
+      "tag": "中文压缩",
+      "title": "AI不赚钱的真相曝光！AI变现幻想破灭？美股反弹危了？",
+      "videoId": "U05l0SFTgWw",
+      "url": "https://www.youtube.com/watch?v=U05l0SFTgWw",
+      "publishedAt": "2026-12-20T13:00:24+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Jacob Shapiro: The Biggest Geopolitical Risk of 2027 w/ Mikkel Rosenvold | The Geopolitical Edge",
-      "videoId": "frAorOPHc9k",
-      "url": "https://www.youtube.com/watch?v=frAorOPHc9k",
-      "publishedAt": "2026-12-19T14:00:08+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Kristin Smith: Crypto Can’t Go Back to the Old Days| President, Solana Policy Institute @ Breakpoint",
-      "videoId": "26mmtJ9cLdc",
-      "url": "https://www.youtube.com/watch?v=26mmtJ9cLdc",
-      "publishedAt": "2026-12-12T14:00:06+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Why the AI Boom Could Force the Fed to Print Money",
-      "videoId": "gSf3OUTR088",
-      "url": "https://www.youtube.com/watch?v=gSf3OUTR088",
-      "publishedAt": "2026-12-11T22:00:08+00:00"
+      "title": "Everyone Is Bearish. Jordi Visser Sees a Different 2027",
+      "videoId": "Li7bEjBgDZ4",
+      "url": "https://www.youtube.com/watch?v=Li7bEjBgDZ4",
+      "publishedAt": "2026-12-20T19:45:37+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 3
   },
-  "generatedAt": "2026-12-20T11:24:36.143Z",
+  "generatedAt": "2026-12-21T13:51:43.370Z",
   "lookbackHours": 336
 }
