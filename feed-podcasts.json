@@ -1,8 +1,20 @@
 {
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Invest Like the Best",
+      "host": "Patrick O'Shaughnessy",
+      "tag": "认知框架",
+      "title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
+      "guid": "c6f1d3e8-fdb2-11f1-98ac-63178cf8f474",
+      "url": "https://colossus.com/episode/human-watermarks/",
+      "publishedAt": "Tue, 22 Dec 2026 13:00:00 -0000",
+      "description": "Jeremy Stern is the editor-in-chief of Colossus. Over lunch, Jeremy and I were trying to put into words what we could spend the next few decades studying together. The phrase he landed on was “human excellence.” When I asked him who best embodied that idea, he told me about David, a bomb technician from East Texas who served alongside him in the Army. We begin with David’s story and what Jeremy believes Leo Tolstoy could have learned from him. The question of whose work is worth studying is one "
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 1
   },
-  "generatedAt": "2026-12-21T13:51:43.370Z",
+  "generatedAt": "2026-12-22T13:13:24.615Z",
   "lookbackHours": 336
 }
