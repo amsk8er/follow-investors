@@ -2,28 +2,28 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "美投讲美股",
-      "handle": "@MeiTouJun",
-      "tag": "中文压缩",
-      "title": "美联储在憋什么大招？美股迎来关键转折！你该如何应对？",
-      "videoId": "TUlOR1KxQ-k",
-      "url": "https://www.youtube.com/watch?v=TUlOR1KxQ-k",
-      "publishedAt": "2026-12-13T03:21:19+00:00"
+      "channel": "Asianometry (Jon Y)",
+      "handle": "@asianometry",
+      "tag": "产业研究",
+      "title": "Why Airlines Don’t Make Airplanes",
+      "videoId": "s74HmD5gonE",
+      "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
+      "publishedAt": "2026-12-13T23:00:10+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "The Market Sell-Off Could Finally Be Over",
-      "videoId": "etmOT6Ga8cQ",
-      "url": "https://www.youtube.com/watch?v=etmOT6Ga8cQ",
-      "publishedAt": "2026-12-22T12:45:38+00:00"
+      "title": "What’s next for the Dollar? With Andreas Steno | Macro Mondays",
+      "videoId": "p1fFXlVzXOs",
+      "url": "https://www.youtube.com/watch?v=p1fFXlVzXOs",
+      "publishedAt": "2026-12-14T15:39:52+00:00"
     }
   ],
   "stats": {
     "youtubeVideos": 2
   },
-  "generatedAt": "2026-12-22T13:13:24.615Z",
+  "generatedAt": "2026-12-23T12:53:57.505Z",
   "lookbackHours": 336
 }
