@@ -1,20 +1,8 @@
 {
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Invest Like the Best",
-      "host": "Patrick O'Shaughnessy",
-      "tag": "认知框架",
-      "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-      "guid": "64a24ab6-f816-11f1-be11-1ba15cf52c8d",
-      "url": "https://colossus.com/episode/the-price-of-certainty/",
-      "publishedAt": "Tue, 15 Dec 2026 13:00:00 -0000",
-      "description": "My guest today is Todd Combs, who spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan’s Strategic Investment Group. In 2018, I joined Todd for one of Warren’s famous six-hour dinners. Someone asked Warren how long he'd spent going through the loan book of a company he was buying. I’ll never forget his answer: “Price is my diligence.” We discuss what he meant by that and how an exercise Warren and Todd used to do before lunch helped them find Apple. The q"
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 1
+    "podcastEpisodes": 0
   },
-  "generatedAt": "2026-12-24T12:58:24.923Z",
+  "generatedAt": "2026-12-25T12:51:27.313Z",
   "lookbackHours": 336
 }
