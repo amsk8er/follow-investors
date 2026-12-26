@@ -2,38 +2,38 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Is Nvidia the Central Bank of AI? w/ Andreas Steno &amp; Mikkel Rosenvold | Macro Mondays",
-      "videoId": "6NO32C9-D9o",
-      "url": "https://www.youtube.com/watch?v=6NO32C9-D9o",
-      "publishedAt": "2026-12-22T04:04:51+00:00"
+      "channel": "Asianometry (Jon Y)",
+      "handle": "@asianometry",
+      "tag": "产业研究",
+      "title": "The Missing Piece Between SRAM and HBM",
+      "videoId": "pxkCeRGgvqM",
+      "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+      "publishedAt": "2026-12-17T23:00:21+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Former Xbox and Liverpool FC Exec. Shares The Recipe | Peter Moore at Breakpoint 2026 in London",
-      "videoId": "kH-BzY0UL50",
-      "url": "https://www.youtube.com/watch?v=kH-BzY0UL50",
-      "publishedAt": "2026-12-17T13:00:09+00:00"
+      "title": "The Fed Is Hiking Into a Disaster, Warns Chris Sullivan",
+      "videoId": "rMgdhDYjp6s",
+      "url": "https://www.youtube.com/watch?v=rMgdhDYjp6s",
+      "publishedAt": "2026-12-17T21:30:32+00:00"
     },
     {
       "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "Trading the Markets: A Christmas Bitcoin Massacre? | w/ Kris Bullock and Bijan Maleki",
-      "videoId": "DekYzRoXn1I",
-      "url": "https://www.youtube.com/watch?v=DekYzRoXn1I",
-      "publishedAt": "2026-12-17T07:11:36+00:00"
+      "title": "Will the Fed Cut in December? | Macro Mondays: November 24, 2025",
+      "videoId": "f_EKxI9QdIw",
+      "url": "https://www.youtube.com/watch?v=f_EKxI9QdIw",
+      "publishedAt": "2026-12-16T14:29:26+00:00"
     }
   ],
   "stats": {
     "youtubeVideos": 3
   },
-  "generatedAt": "2026-12-25T12:51:27.313Z",
+  "generatedAt": "2026-12-26T12:09:11.981Z",
   "lookbackHours": 336
 }
