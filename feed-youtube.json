@@ -2,18 +2,48 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "美投讲美股",
-      "handle": "@MeiTouJun",
-      "tag": "中文压缩",
-      "title": "2026投资复盘：趋势看对了，为什么赚不到钱？26年赚得最少，但收获最大！",
-      "videoId": "n6C4Z_GUgco",
-      "url": "https://www.youtube.com/watch?v=n6C4Z_GUgco",
-      "publishedAt": "2026-12-27T01:38:32+00:00"
+      "channel": "Asianometry (Jon Y)",
+      "handle": "@asianometry",
+      "tag": "产业研究",
+      "title": "Looking Back at 2026",
+      "videoId": "so5AeaU7srU",
+      "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
+      "publishedAt": "2026-12-27T23:00:31+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Bitcoin Could &quot;Collapse Within Six Years&quot; Because of Its Design",
+      "videoId": "BAseJvsXYjs",
+      "url": "https://www.youtube.com/watch?v=BAseJvsXYjs",
+      "publishedAt": "2026-12-27T14:00:28+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Why 2027 Could Be a Turning Point for America | The Geopolitical Edge",
+      "videoId": "xkz6UKpzOG8",
+      "url": "https://www.youtube.com/watch?v=xkz6UKpzOG8",
+      "publishedAt": "2026-12-27T14:00:20+00:00"
+    },
+    {
+      "source": "youtube",
+      "channel": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "tag": "认知框架",
+      "title": "Jacob Shapiro: The Biggest Geopolitical Risk of 2027 w/ Mikkel Rosenvold | The Geopolitical Edge",
+      "videoId": "frAorOPHc9k",
+      "url": "https://www.youtube.com/watch?v=frAorOPHc9k",
+      "publishedAt": "2026-12-19T14:00:08+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 1
+    "youtubeVideos": 4
   },
-  "generatedAt": "2026-12-27T12:23:05.807Z",
+  "generatedAt": "2026-12-28T15:10:17.454Z",
   "lookbackHours": 336
 }
