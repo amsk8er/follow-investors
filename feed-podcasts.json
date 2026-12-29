@@ -1,8 +1,20 @@
 {
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Invest Like the Best",
+      "host": "Patrick O'Shaughnessy",
+      "tag": "认知框架",
+      "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "guid": "a440bd1c-0322-11f2-adeb-6f901846dd1b",
+      "url": "https://colossus.com/episode/return-on-ideas/",
+      "publishedAt": "Tue, 29 Dec 2026 13:00:00 -0000",
+      "description": "Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee. He got the idea from his credit score, which was still suffering from payments he'd missed as a teenager, years after the sale of PayPal had made him wealthy. When he looked into why, he saw a lending industry betting against its customers, and he's been try"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 1
   },
-  "generatedAt": "2026-12-28T15:10:17.454Z",
+  "generatedAt": "2026-12-29T14:16:12.717Z",
   "lookbackHours": 336
 }
