@@ -2,48 +2,18 @@
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Asianometry (Jon Y)",
-      "handle": "@asianometry",
-      "tag": "产业研究",
-      "title": "Onsens versus Geothermal Energy in Japan",
-      "videoId": "DOG2lmRNMdA",
-      "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
-      "publishedAt": "2026-12-20T23:00:39+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "美投讲美股",
-      "handle": "@MeiTouJun",
-      "tag": "中文压缩",
-      "title": "AI不赚钱的真相曝光！AI变现幻想破灭？美股反弹危了？",
-      "videoId": "U05l0SFTgWw",
-      "url": "https://www.youtube.com/watch?v=U05l0SFTgWw",
-      "publishedAt": "2026-12-20T13:00:24+00:00"
-    },
-    {
-      "source": "youtube",
       "channel": "Real Vision",
       "handle": "@RealVisionFinance",
       "tag": "认知框架",
-      "title": "The Fed's Backdoor Liquidity Could Change Everything",
-      "videoId": "3Jqf8i7-f6w",
-      "url": "https://www.youtube.com/watch?v=3Jqf8i7-f6w",
-      "publishedAt": "2026-12-29T13:00:30+00:00"
-    },
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "Everyone Is Bearish. Jordi Visser Sees a Different 2027",
-      "videoId": "Li7bEjBgDZ4",
-      "url": "https://www.youtube.com/watch?v=Li7bEjBgDZ4",
-      "publishedAt": "2026-12-20T19:45:37+00:00"
+      "title": "The Market Sell-Off Could Finally Be Over",
+      "videoId": "etmOT6Ga8cQ",
+      "url": "https://www.youtube.com/watch?v=etmOT6Ga8cQ",
+      "publishedAt": "2026-12-22T12:45:38+00:00"
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 1
   },
-  "generatedAt": "2026-12-29T14:16:12.717Z",
+  "generatedAt": "2026-12-30T13:26:22.912Z",
   "lookbackHours": 336
 }
