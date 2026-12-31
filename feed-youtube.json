@@ -1,19 +1,8 @@
 {
-  "youtube": [
-    {
-      "source": "youtube",
-      "channel": "Real Vision",
-      "handle": "@RealVisionFinance",
-      "tag": "认知框架",
-      "title": "The Market Sell-Off Could Finally Be Over",
-      "videoId": "etmOT6Ga8cQ",
-      "url": "https://www.youtube.com/watch?v=etmOT6Ga8cQ",
-      "publishedAt": "2026-12-22T12:45:38+00:00"
-    }
-  ],
+  "youtube": [],
   "stats": {
-    "youtubeVideos": 1
+    "youtubeVideos": 0
   },
-  "generatedAt": "2026-12-30T13:26:22.912Z",
+  "generatedAt": "2026-12-31T13:41:17.790Z",
   "lookbackHours": 336
 }
